@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">Zwiebelsuppe</title>
+<desc id="desc">Illustration einer Schale goldbrauner Zwiebelsuppe mit Zwiebelstreifen.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d6c0"/><stop offset="1" stop-color="#d5aa91"/></linearGradient>
+  <radialGradient id="bowl"><stop stop-color="#fffdf5"/><stop offset=".85" stop-color="#f6f0e4"/><stop offset="1" stop-color="#d7cbbb"/></radialGradient>
+  <radialGradient id="soup" cx=".4" cy=".35"><stop stop-color="#cca35c"/><stop offset=".6" stop-color="#ab813e"/><stop offset="1" stop-color="#8a632d"/></radialGradient>
+
+
+</defs>
+<rect width="1000" height="760" fill="url(#bg)"/>
+<path d="M0 85Q270-20 510 80T1000 62V0H0Z" fill="#fff7e9" opacity=".38"/>
+<path d="M805 430L1000 337V760H866Z" fill="#f8eddc" opacity=".45"/>
+<ellipse cx="505" cy="407" rx="330" ry="288" fill="#78523c" opacity=".19"/>
+<circle cx="500" cy="375" r="301" fill="#fffcf5" stroke="#d8cbbb" stroke-width="13"/>
+<circle cx="500" cy="375" r="275" fill="url(#bowl)" stroke="#ece3d4" stroke-width="12"/>
+<circle cx="500" cy="375" r="248" fill="url(#soup)"/>
+<circle cx="500" cy="375" r="239" fill="none" stroke="#ddc58e" stroke-width="4" opacity=".4"/>
+
+<g fill="#e5cf9b" opacity=".42"><circle cx="340" cy="346" r="5"/><circle cx="590" cy="488" r="4"/><circle cx="402" cy="502" r="5"/><circle cx="657" cy="350" r="4"/><circle cx="534" cy="198" r="3"/><circle cx="357" cy="427" r="3"/></g>
+<g fill="#77513a" opacity=".8"><circle cx="442" cy="245" r="2.5"/><circle cx="575" cy="445" r="2.5"/><circle cx="390" cy="399" r="2"/><circle cx="620" cy="301" r="2"/><circle cx="487" cy="457" r="2.5"/><circle cx="556" cy="255" r="2"/></g>
+
+
+
+
+
+
+
+<g fill="none" stroke="#e7cb8d" stroke-width="8" stroke-linecap="round" opacity=".85"><path d="M350 230q-35 15 -12 45t56 0q30-24-4-40"/><path d="M393 287q-35 15 -12 45t56 0q30-24-4-40"/><path d="M436 344q-35 15 -12 45t56 0q30-24-4-40"/><path d="M479 401q-35 15 -12 45t56 0q30-24-4-40"/><path d="M522 458q-35 15 -12 45t56 0q30-24-4-40"/><path d="M565 255q-35 15 -12 45t56 0q30-24-4-40"/><path d="M608 312q-35 15 -12 45t56 0q30-24-4-40"/><path d="M371 369q-35 15 -12 45t56 0q30-24-4-40"/><path d="M414 426q-35 15 -12 45t56 0q30-24-4-40"/><path d="M457 483q-35 15 -12 45t56 0q30-24-4-40"/><path d="M500 280q-35 15 -12 45t56 0q30-24-4-40"/><path d="M543 337q-35 15 -12 45t56 0q30-24-4-40"/><path d="M586 394q-35 15 -12 45t56 0q30-24-4-40"/><path d="M629 451q-35 15 -12 45t56 0q30-24-4-40"/></g></svg>

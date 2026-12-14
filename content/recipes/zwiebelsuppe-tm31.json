@@ -1,0 +1,76 @@
+{
+  "slug": "zwiebelsuppe-tm31",
+  "title": "Zwiebelsuppe aus dem Thermomix TM31",
+  "subtitle": "Zwiebelsuppe mit feinen Zwiebelstreifen und Weisswein – auf Wunsch mit Käsetoast überbacken.",
+  "category": "Suppen",
+  "tags": [
+    "Thermomix TM31",
+    "Vegetarisch"
+  ],
+  "minutes": 40,
+  "difficulty": "Einfach",
+  "servings": 4,
+  "image": "assets/covers/zwiebelsuppe-tm31.svg",
+  "color": "#dbc39d",
+  "author": "Unsere Küche · nach Thermomix Rezeptentwicklung",
+  "source": "https://www.rezeptwelt.de/suppen-rezepte/zwiebelsuppe/esf65jvm-e2d56-346715-cfcd2-a3jjidsz",
+  "ingredients": [
+    {
+      "amount": 500,
+      "unit": "g",
+      "name": "Zwiebeln"
+    },
+    {
+      "amount": 40,
+      "unit": "g",
+      "name": "Butter"
+    },
+    {
+      "amount": 10,
+      "unit": "g",
+      "name": "Olivenöl"
+    },
+    {
+      "amount": 800,
+      "unit": "ml",
+      "name": "Gemüsebrühe"
+    },
+    {
+      "amount": 100,
+      "unit": "ml",
+      "name": "trockener Weisswein"
+    },
+    {
+      "amount": 0.5,
+      "unit": "TL",
+      "name": "Paprikapulver, edelsüss"
+    },
+    {
+      "amount": null,
+      "unit": "",
+      "name": "Salz"
+    },
+    {
+      "amount": null,
+      "unit": "",
+      "name": "Pfeffer"
+    },
+    {
+      "amount": 4,
+      "unit": "Scheiben",
+      "name": "Toastbrot (optional zum Überbacken)"
+    },
+    {
+      "amount": 100,
+      "unit": "g",
+      "name": "geriebener Gruyère (optional zum Überbacken)"
+    }
+  ],
+  "steps": [
+    "Zwiebeln schälen, halbieren und von Hand in dünne Streifen schneiden.",
+    "Zwiebeln, Butter und Olivenöl in den Mixtopf geben. Deckel und originalen TM31-Messbecher einsetzen. 5 Min. / Varoma / Linkslauf / Stufe 1 dünsten.",
+    "Gemüsebrühe, Weisswein und Paprikapulver hinzufügen. 20 Min. / 100 °C / Linkslauf / Stufe 1 garen. Mit Salz und Pfeffer abschmecken. Die Suppe nicht pürieren.",
+    "Optional den Backofen auf 200 °C Ober-/Unterhitze vorheizen und das Brot toasten. Suppe in ofenfeste Suppenschalen füllen, je eine Scheibe Toast darauflegen und mit dem Käse bestreuen. Etwa 5–10 Minuten überbacken, bis der Käse goldbraun ist."
+  ],
+  "tip": "Angepasst nach dem Vorwerk-Rezept: Zwiebelstreifen statt stark zerkleinerter Zwiebeln, weniger Wein und Salz erst zum Abschmecken. Im TM31 maximal 2 Liter einfüllen. Grössere Mengen in mehreren Durchgängen kochen; der Portionsrechner passt nur die Zutaten an."
+}
